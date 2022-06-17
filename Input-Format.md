@@ -2,7 +2,7 @@ the input format must be a folder with each chapter in it's own text file named 
 
 e.g
 
-- example
+- Book_Title(underscores replace spaces)
   - 1.txt
   - 2.txt
   - ...
